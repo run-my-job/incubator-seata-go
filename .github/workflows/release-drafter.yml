@@ -1,11 +1,6 @@
 name: Release Drafter
 
-on:
-  push:
-    branches:
-      - unstable
-  pull_request_target:
-    types: [ opened, reopened, synchronize ]
+on: push
 
 permissions:
   contents: write
@@ -16,7 +11,7 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: release-drafter/release-drafter@v6
         env:

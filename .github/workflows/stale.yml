@@ -26,7 +26,7 @@ permissions:
   issues: write
 jobs:
   stale:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/stale@v4
         with:
@@ -36,15 +36,19 @@ jobs:
           days-before-issue-close: -1
           exempt-issue-labels: 'feature'
           stale-issue-message: >
-            This issue has not been active for the past 4 weeks, so we will automatically close this issue after 7 days
+            This issue has not been active for the past 4 weeks, so we will automatically
+            close this issue after 7 days
           close-issue-message: >
-            This issue has not been active for the past 5 weeks, so we are closing it now
+            This issue has not been active for the past 5 weeks, so we are closing
+            it now
 
           #never automatically stale pr
           days-before-pr-stale: -1
           #never automatically close pr
           days-before-pr-close: -1
           stale-pr-message: >
-            This PR has not been active for the past 12 weeks, so we will automatically close this issue after seven days
+            This PR has not been active for the past 12 weeks, so we will automatically
+            close this issue after seven days
           close-pr-message: >
-            This PR has not had any activity for the past 13 weeks, so we are now closing it down
+            This PR has not had any activity for the past 13 weeks, so we are now
+            closing it down
